@@ -1,0 +1,20 @@
+[
+    {
+        "date": "2026-7-17",
+        "category": "food",
+        "description": "Burger",
+        "amount": 8.5
+    },
+    {
+        "date": "2026-7-18",
+        "category": "clothes",
+        "description": "froks",
+        "amount": 21.0
+    },
+    {
+        "date": "2026-7-19",
+        "category": "decoration",
+        "description": "vase with flowers",
+        "amount": 6.0
+    }
+]
